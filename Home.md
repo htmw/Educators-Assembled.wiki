@@ -4,7 +4,7 @@
 
 # Project Description
 
---Include project description here--
+--Include project description here-- A description what the project is. This is not a problem statement.
 
 --Link the docs here-- Project Description as PDF | Project Description as Word Document
 
@@ -16,6 +16,8 @@ Team Members
 
 ***
 # Project Design
+--An overview how you are going to implement your project.--
+
 ## Brainstorming Design
 --Place image of brainstorm design here--
 
