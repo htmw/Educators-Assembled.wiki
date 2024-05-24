@@ -11,7 +11,7 @@
 ***
 
 Team Members
-| ![O Arroyo](https://github.com/htmw/Educators-Assembled/assets/128095011/3287f9b0-2580-4c72-abba-8c13e75910a2) Olivia Arroyo <br>oa92316n@pace.edu | Xiaofeng Leng <br>xl98363p@pace.edu | ![A Obas](https://media.licdn.com/dms/image/C4D03AQGcu18OgbUXDg/profile-displayphoto-shrink_1000_1000/0/1517531376743?e=1721865600&v=beta&t=Unr7lUx8PyjavAtk2UK_LJ_tLjikzJzgzN2WUtp17go) Amelie Obas <br>ao89721@pace.edu |
+| ![O Arroyo](https://github.com/htmw/Educators-Assembled/assets/128095011/3287f9b0-2580-4c72-abba-8c13e75910a2) Olivia Arroyo <br>oa92316n@pace.edu | Xiaofeng Leng <br>xl98363p@pace.edu | ![A Obas](https://media.licdn.com/dms/image/C4D03AQGcu18OgbUXDg/profile-displayphoto-shrink_800_800/0/1517531376743?e=1721865600&v=beta&t=Unr7lUx8PyjavAtk2UK_LJ_tLjikzJzgzN2WUtp17go) Amelie Obas <br>ao89721@pace.edu |
 |:---: | :---: | :---:|
 
 ***
