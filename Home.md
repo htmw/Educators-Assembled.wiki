@@ -1,1 +1,57 @@
-Welcome to the Educators-Assembled wiki!
+# --Add team project icon image here-- 
+
+***
+
+# Project Description
+
+--Include project description here--
+
+--Link the docs here-- Project Description as PDF | Project Description as Word Document
+
+***
+
+Team Members
+| ![O Arroyo](https://github.com/htmw/Educators-Assembled/assets/128095011/3287f9b0-2580-4c72-abba-8c13e75910a2) Olivia Arroyo <br>oa92316n@pace.edu | Xiaofeng Leng <br>xl98363p@pace.edu | Amelie Obas <br>ao89721@pace.edu |
+|:---: | :---: | :---:|
+
+***
+# Project Design
+## Brainstorming Design
+--Place image of brainstorm design here--
+
+## Final Design
+--Place image of final design here--
+--Include description of changes of the design--
+
+# Language and Tools
+## Programming Languages and Frameworks
+## Algorithms
+## Databases
+## Tools
+
+# CS691 - Summer 2024 Deliverables 
+## Presentations (Sprint Reviews)
+### Sprint 1
+
+## Spring Burndown Charts and Completed Tasks
+### Sprint 1
+
+## Retrospectives
+### Sprint 1
+
+## Team Working Agreement
+--Link docs here-- Team Working Agreement as PDF | Team Working Agreement as Word Document
+
+## Diagrams
+
+# Additional Project Artifacts
+## Product Personas
+-- Include three personas here--
+
+## User Stories
+
+## Acceptance Criteria 
+
+## Application Test Cases
+
+
