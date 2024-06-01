@@ -1,5 +1,5 @@
 # Educators-Assembled - Pace Capstone Project 2024
-
+![MAPP LOGO](https://github.com/htmw/Educators-Assembled/assets/117570942/74fa29de-7651-4035-923d-4e374b46d808)
 
 ***
 
