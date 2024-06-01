@@ -54,7 +54,7 @@ Team Members
 
 [Teacher](https://github.com/user-attachments/files/15520090/TeacherPersona.pdf)
 
-[Tutor Persona](https://github.com/user-attachments/files/15520092/TutorPersona.pdf)
+[Tutor](https://github.com/user-attachments/files/15520092/TutorPersona.pdf)
 
 ## User Stories
 
