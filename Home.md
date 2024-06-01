@@ -1,6 +1,6 @@
-# --Add team project icon image here-- 
+# MAPP - Pace Capstone Project 2024
 
-***
+
 
 # Project Description
 
