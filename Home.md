@@ -1,4 +1,4 @@
-# MAPP - Pace Capstone Project 2024
+# Educators-Assembled - Pace Capstone Project 2024
 
 
 
