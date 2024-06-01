@@ -51,7 +51,9 @@ Team Members
 # Additional Project Artifacts
 ## Product Personas
 [Student](https://github.com/user-attachments/files/15520084/StudentPersona.pdf)
+
 [Teacher](https://github.com/user-attachments/files/15520090/TeacherPersona.pdf)
+
 [Tutor Persona](https://github.com/user-attachments/files/15520092/TutorPersona.pdf)
 
 ## User Stories
