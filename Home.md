@@ -37,7 +37,7 @@ Team Members
 ## Presentations (Sprint Reviews)
 ### Sprint 1
 
-## Spring Burndown Charts and Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1
 
 ## Retrospectives
