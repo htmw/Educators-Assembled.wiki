@@ -8,7 +8,7 @@
 
 The Math APP provides instant access to targeted resources, helping students tackle math problems effectively and offering educators insights into student growth and struggles. 
 
-For students who struggle with understanding and solving homework problems independently, and teachers and tutors who need support with responsive pedagogy through technology, the Math APP is a smart homework assistant and educational tool. It identifies the topic of math problems through real time camera input, provides step-by-step solutions and valuable resources such as model problems and interactive tutorials.  
+For students who struggle with understanding and solving homework problems independently, and teachers and tutors who need support with responsive pedagogy through technology, the Math APP is a smart homework assistant and educational tool. It identifies the topic of math problems through real time camera input, provides step-by-step instructions and valuable resources such as model problems and interactive tutorials.  
 
 The Math App caters to students requiring real-time educational resources and educators aiming to better gauge their students’ understanding and mastery of the material. Unlike manual search methods, our application leverages advanced image recognition and AI technology to offer instant, detailed assistance, making learning math more accessible and less frustrating. 
 
