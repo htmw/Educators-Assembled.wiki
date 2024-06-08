@@ -53,7 +53,8 @@ Team Members
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/Jetpack_logo1.png" alt="Jetpack Logo" style="width: 100px;">
             <div><strong>Andriod Jetpack</strong></div>
         </td>
-    </tr>
+
+https://github.com/htmw/Educators-Assembled/blob/main/Jetpack_logo1.png    </tr>
 </table>
 
 
