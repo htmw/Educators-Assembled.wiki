@@ -73,7 +73,7 @@ Team Members
             <div><strong>Github</strong></div>
         </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Android_Studio_Icon1.png" alt="Anriod Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Android_Studio_Icon1.png" alt="Andriod Logo" style="width: 100px;">
             <div><strong>Andriod Studio</strong></div>
         </td>
    </tr>
