@@ -50,11 +50,9 @@ Team Members
             <div><strong>Canva</strong></div>
         </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/canva%20logo1.jpg" alt="Canva Logo" style="width: 100px;">
-            <div><strong>Canva</strong></div>
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Jetpack_logo1.png" alt="Jetpack Logo" style="width: 100px;">
+            <div><strong>Andriod Jetpack</strong></div>
         </td>
-
-
     </tr>
 </table>
 
