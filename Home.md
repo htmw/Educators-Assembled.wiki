@@ -39,11 +39,18 @@ Team Members
 ## Algorithms
 ## Databases
 ## Tools
-!["Figma Logo"](https://github.com/htmw/Educators-Assembled/blob/main/figma%20logo1.png)
-<div> 
-  <strong>Figma<strong>
-</div>
-
+<table>
+    <tr>
+        <td style="text-align: center;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/figma%20logo1.png" alt="Figma Logo" style="width: 100px;">
+            <div><strong>Figma</strong></div>
+        </td>
+        <td style="text-align: center;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/canva%20logo1.jpg" alt="Canva Logo" style="width: 100px;">
+            <div><strong>Canva</strong></div>
+        </td>
+    </tr>
+</table>
 
 
 # CS691 - Summer 2024 Deliverables 
