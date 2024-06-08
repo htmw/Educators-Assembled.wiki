@@ -39,6 +39,7 @@ Team Members
 ## Algorithms
 ## Databases
 ## Tools
+!["Alt text"](screenshot.png)
 
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
