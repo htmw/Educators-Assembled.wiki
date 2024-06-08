@@ -36,6 +36,18 @@ Team Members
 
 # Language and Tools
 ## Programming Languages and Frameworks
+<table>
+    <tr>
+        <td style="text-align: center;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/figma%20logo1.png" alt="Kotlin Logo" style="width: 100px;">
+            <div><strong>Kotlin</strong></div>
+        </td>
+        <td style="text-align: center;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/canva%20logo1.jpg" alt="Tensor Logo" style="width: 100px;">
+            <div><strong>TensorLite Flow</strong></div>
+        </td>
+   </tr>
+</table>
 
 ## Algorithms
 
@@ -57,12 +69,11 @@ Team Members
             <div><strong>Andriod Jetpack</strong></div>
         </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/github%20logo.png " alt="Github Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/github%20logo.png" alt="Github Logo" style="width: 100px;">
             <div><strong>Github</strong></div>
         </td>
-        </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/github%20logo.png " alt="Anriod Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Android_Studio_Icon1.png" alt="Anriod Logo" style="width: 100px;">
             <div><strong>Andriod Studio</strong></div>
         </td>
    </tr>
