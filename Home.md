@@ -43,7 +43,7 @@ Team Members
             <div><strong>Kotlin</strong></div>
         </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/tensorflow%20lite%20logo.png" alt="Tensor Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/tensorflow%20lite%20logo1.png" alt="Tensor Logo" style="width: 100px;">
             <div><strong>TensorLite Flow</strong></div>
         </td>
    </tr>
