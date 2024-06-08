@@ -39,7 +39,7 @@ Team Members
 <table>
     <tr>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/figma%20logo1.png" alt="Kotlin Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Kotlin_Icon1.png" alt="Kotlin Logo" style="width: 100px;">
             <div><strong>Kotlin</strong></div>
         </td>
         <td style="text-align: center;">
