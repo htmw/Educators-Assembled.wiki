@@ -49,6 +49,12 @@ Team Members
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/canva%20logo1.jpg" alt="Canva Logo" style="width: 100px;">
             <div><strong>Canva</strong></div>
         </td>
+        <td style="text-align: center;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/canva%20logo1.jpg" alt="Canva Logo" style="width: 100px;">
+            <div><strong>Canva</strong></div>
+        </td>
+
+
     </tr>
 </table>
 
