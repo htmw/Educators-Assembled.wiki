@@ -69,7 +69,7 @@ Team Members
             <div><strong>Andriod Jetpack</strong></div>
         </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/github%20logo.png" alt="Github Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/github%20logo1.png" alt="Github Logo" style="width: 100px;">
             <div><strong>Github</strong></div>
         </td>
         <td style="text-align: center;">
