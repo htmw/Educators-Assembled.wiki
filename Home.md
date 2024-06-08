@@ -39,7 +39,7 @@ Team Members
 ## Algorithms
 ## Databases
 ## Tools
-!["Figma Logo"](https://github.com/htmw/Educators-Assembled/blob/main/figma%20logo.png)  
+!["Figma Logo"](https://github.com/htmw/Educators-Assembled/blob/main/figma%20logo1.png)  
 
 
 # CS691 - Summer 2024 Deliverables 
