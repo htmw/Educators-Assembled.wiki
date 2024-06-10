@@ -87,7 +87,8 @@ Testing and Debugging: Conduct thorough testing and debugging to ensure the func
 ### Sprint 1
 
 ## Sprint Burndown Charts and Completed Tasks
-### Sprint 1
+### Sprint 1 Completed Tasks
+    1. 
 
 ## Retrospectives
 ### Sprint 1
