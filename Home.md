@@ -88,7 +88,7 @@ Testing and Debugging: Conduct thorough testing and debugging to ensure the func
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1 Completed Tasks
-    1. 
+    [1. Sprint 1 Completed Tasks](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%201%20Completed%20Tasks.jpg)
 
 ## Retrospectives
 ### Sprint 1
