@@ -33,13 +33,6 @@ User Interface: Design a simple and intuitive user interface to facilitate easy 
 
 Testing and Debugging: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
 
-## Brainstorming Design
---Place image of brainstorm design here--
-
-## Final Design
---Place image of final design here--
---Include description of changes of the design--
-
 # Language and Tools
 ## Programming Languages and Frameworks
 <table>
@@ -85,6 +78,10 @@ Testing and Debugging: Conduct thorough testing and debugging to ensure the func
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
 ### Sprint 1
+1.  --Add video here 
+ 1a. [View Deliverable 1 Presentation as PDF](https://github.com/user-attachments/files/15780266/Deliverable.1.Presentation.pdf) | [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
+
+
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1 Completed Tasks
