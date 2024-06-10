@@ -40,7 +40,7 @@ Team Members
 <table>
     <tr>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Kotlin_Icon1.png" alt="Kotlin Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/assets/128095011/ad67307e-02a3-423d-93ee-8629a6c87b07" alt="Java Logo" style="width: 100px;">
             <div><strong>Kotlin</strong></div>
         </td>
         <td style="text-align: center;">
@@ -49,10 +49,6 @@ Team Members
         </td>
    </tr>
 </table>
-
-## Algorithms
-
-## Databases
 
 ## Tools
 <table>
