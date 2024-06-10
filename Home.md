@@ -41,7 +41,7 @@ Team Members
     <tr>
         <td style="text-align: center;">
             <img src="https://github.com/htmw/Educators-Assembled/assets/128095011/ad67307e-02a3-423d-93ee-8629a6c87b07" alt="Java Logo" style="width: 100px;">
-            <div><strong>Kotlin</strong></div>
+            <div><strong>Java</strong></div>
         </td>
         <td style="text-align: center;">
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/tensorflow%20lite%20logo1.png" alt="Tensor Logo" style="width: 100px;">
