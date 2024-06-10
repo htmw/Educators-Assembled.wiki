@@ -12,7 +12,7 @@ For students who struggle with understanding and solving homework problems indep
 
 The Math App caters to students requiring real-time educational resources and educators aiming to better gauge their students’ understanding and mastery of the material. Unlike manual search methods, our application leverages advanced image recognition and AI technology to offer instant, detailed assistance, making learning math more accessible and less frustrating. 
 
-[Project Description as PDF](https://github.com/user-attachments/files/15666073/Project.Description.1.pdf)|
+[Project Description as PDF](https://github.com/user-attachments/files/15666073/Project.Description.1.pdf) | 
 [Project Description as Word Document](https://github.com/user-attachments/files/15666035/Project.Description.1.docx)
 
 
