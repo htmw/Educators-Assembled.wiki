@@ -25,13 +25,13 @@ The Math App caters to students requiring real-time educational resources and ed
 
 ***
 # Project Design
-Camera Input: Implement CameraX to allow users to capture images of math problems directly within the app.
+**Camera Input**: Implement CameraX to allow users to capture images of math problems directly within the app.
 
-Image Recognition: Utilize TensorFlow Lite for image recognition to identify math problem topics from the captured images.
+**Image Recognition**: Utilize TensorFlow Lite for image recognition to identify math problem topics from the captured images.
 
-User Interface: Design a simple and intuitive user interface to facilitate easy navigation and interaction with the app.
+**User Interface**: Design a simple and intuitive user interface to facilitate easy navigation and interaction with the app.
 
-Testing and Debugging: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
+**Testing and Debugging**: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
 
 # Language and Tools
 ## Programming Languages and Frameworks
