@@ -78,10 +78,9 @@ Testing and Debugging: Conduct thorough testing and debugging to ensure the func
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
 ### Sprint 1
-1.  --Add video here 
-> 1a. [View Deliverable 1 Presentation as PDF](https://github.com/user-attachments/files/15780266/Deliverable.1.Presentation.pdf)
-> 1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
-
+1. Add video <br>
+1a. [View Deliverable 1 Presentation as PDF](https://github.com/user-attachments/files/15780266/Deliverable.1.Presentation.pdf) <br>
+1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
 
 
 ## Sprint Burndown Charts and Completed Tasks
