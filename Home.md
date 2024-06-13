@@ -78,7 +78,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
 ### Sprint 1
-1.  [Watch Deliverable 1 Presentation Video](https://youtu.be/spwEu2_kRBw) | [Click here to download mp4 file] () <br>
+1.  [Watch Deliverable 1 Presentation Video](https://youtu.be/spwEu2_kRBw) | [Click here to download the mp4](https://github.com/htmw/Educators-Assembled/blob/main/Educators%20Assembled%20Sprint%201%20Deliverable.mp4) <br>
 1a. [View Deliverable 1 Presentation as PDF](https://github.com/user-attachments/files/15780266/Deliverable.1.Presentation.pdf) <br>
 1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
 
