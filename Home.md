@@ -10,7 +10,7 @@ The Math APP provides instant access to targeted resources, helping students tac
 
 For students who struggle with understanding and solving homework problems independently, and teachers and tutors who need support with responsive pedagogy through technology, the Math APP is a smart homework assistant and educational tool. It identifies the topic of math problems through real time camera input, provides step-by-step instructions and valuable resources such as model problems and interactive tutorials.  
 
-The Math App caters to students requiring real-time educational resources and educators aiming to better gauge their students’ understanding and mastery of the material. Unlike manual search methods, our application leverages advanced image recognition and AI technology to offer instant, detailed assistance, making learning math more accessible and less frustrating. 
+The Math APP caters to students requiring real-time educational resources and educators aiming to better gauge their students’ understanding and mastery of the material. Unlike manual search methods, our application leverages advanced image recognition and AI technology to offer instant, detailed assistance, making learning math more accessible and less frustrating. 
 
 [Project Description as PDF](https://github.com/user-attachments/files/15666073/Project.Description.1.pdf) | 
 [Project Description as Word Document](https://github.com/user-attachments/files/15666035/Project.Description.1.docx)
@@ -78,7 +78,7 @@ The Math App caters to students requiring real-time educational resources and ed
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
 ### Sprint 1
-1. Add video <br>
+1.  [Watch Deliverable 1 Presentation Video](https://youtu.be/spwEu2_kRBw) | [Click here to download mp4 file] () <br>
 1a. [View Deliverable 1 Presentation as PDF](https://github.com/user-attachments/files/15780266/Deliverable.1.Presentation.pdf) <br>
 1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
 
