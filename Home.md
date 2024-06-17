@@ -89,6 +89,9 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 ## Retrospectives
 ### Sprint 1
+1. [Watch Sprint 1 Retrospective Video](https://youtu.be/Urx7-Mar1ZM) | [Download Sprint 1 Retrospective Video](https://github.com/htmw/Educators-Assembled/assets/128095011/d77b998e-7967-429e-af02-75801e82600e)<br>
+1a. [View Sprint 1 Retrospective Presentation](https://github.com/user-attachments/files/15878110/Retrospective.1.Presentation.pdf)
+
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/user-attachments/files/15541041/Team.Agreement.pdf) | [Team Agreement as Word Document](https://github.com/user-attachments/files/15541044/Team.Agreement.docx)
