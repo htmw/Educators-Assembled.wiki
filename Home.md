@@ -92,7 +92,9 @@ The Math APP caters to students requiring real-time educational resources and ed
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%201%20Completed%20Tasks.jpg)
 
 ### Sprint 2 Burndown Charts and Completed Tasks
-1. Chart | Tasks
+1. Burndown Chart
+2. Completed Tasks
+3. Team Velocity
 
 ## Retrospectives
 ### Sprint 1
