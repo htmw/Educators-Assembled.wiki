@@ -82,16 +82,24 @@ The Math APP caters to students requiring real-time educational resources and ed
 1a. [View Deliverable 1 Presentation as PDF](https://github.com/user-attachments/files/15780266/Deliverable.1.Presentation.pdf) <br>
 1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
 
+### Sprint 2
+2. Video <br>
+2a. Deliverable 2 PDF<br>
+2b. Deliverable 2 PPT
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1 Completed Tasks
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%201%20Completed%20Tasks.jpg)
+
+### Sprint 2 Burndown Charts and Completed Tasks
+1. Chart | Tasks
 
 ## Retrospectives
 ### Sprint 1
 1. [Watch Sprint 1 Retrospective Video](https://youtu.be/Urx7-Mar1ZM) | [Download Sprint 1 Retrospective Video](https://github.com/htmw/Educators-Assembled/assets/128095011/d77b998e-7967-429e-af02-75801e82600e)<br>
 1a. [View Sprint 1 Retrospective Presentation](https://github.com/user-attachments/files/15878110/Retrospective.1.Presentation.pdf)
 
+### Sprint 2
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/user-attachments/files/15541041/Team.Agreement.pdf) | [Team Agreement as Word Document](https://github.com/user-attachments/files/15541044/Team.Agreement.docx)
