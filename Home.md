@@ -61,14 +61,14 @@ The Math APP caters to students requiring real-time educational resources and ed
         </td>
         <td style="text-align: center;">
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/Jetpack_logo1.png" alt="Jetpack Logo" style="width: 100px;">
-            <div><strong>Andriod Jetpack</strong></div>
+            <div><strong>Android Jetpack</strong></div>
         </td>
         <td style="text-align: center;">
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/github%20logo1.png" alt="Github Logo" style="width: 100px;">
             <div><strong>Github</strong></div>
         </td>
         <td style="text-align: center;">
-            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Android_Studio_Icon1.png" alt="Andriod Logo" style="width: 100px;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/Android_Studio_Icon1.png" alt="Android Logo" style="width: 100px;">
             <div><strong>Andriod Studio</strong></div>
         </td>
    </tr>
