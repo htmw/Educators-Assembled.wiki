@@ -120,7 +120,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 [Tutor](https://github.com/user-attachments/files/15520092/TutorPersona.pdf)
 
 ## User Stories
-[Product Backlog User Stories]()
+[Product Backlog User Stories pdf](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_%20User%20Stories.pdf)
 
 ## Acceptance Criteria 
 
