@@ -123,7 +123,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 [View Product Backlog User Stories PDF](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_%20User%20Stories.pdf) | [Download Product Backlog User Stories as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Product%20Backlog%20User%20Stories.xlsx)
 
 ## Acceptance Criteria 
-[View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel]()
+[View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.xlsx)
 
 ## Application Test Cases
 
