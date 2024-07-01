@@ -131,5 +131,5 @@ The Math APP caters to students requiring real-time educational resources and ed
 [View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.xlsx)
 
 ## Application Test Cases
-
+[View Acceptance Criteria PDF]()
 
