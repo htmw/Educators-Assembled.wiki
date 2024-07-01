@@ -110,6 +110,8 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 
 ## Diagrams
+[Conceptual Archictecture Diagram](https://github.com/user-attachments/files/16059344/Conceptual_Archictecture_Diagram.pdf)
+
 
 # Additional Project Artifacts
 ## Product Personas
