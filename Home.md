@@ -33,6 +33,10 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 **Testing and Debugging**: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
 
+# User Interface
+
+**[INSERT SCREENSHOTS]()**
+
 # Language and Tools
 ## Programming Languages and Frameworks
 <table>
