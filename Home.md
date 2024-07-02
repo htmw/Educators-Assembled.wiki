@@ -94,7 +94,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 ### Sprint 2 Burndown Charts and Completed Tasks
 1. [Burndown Chart](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Burnout%20Chart%20-%20CFD%20.pdf)
 2. Completed Tasks
-3. Team Velocity
+3. [Team Velocity]()
 
 ## Retrospectives
 ### Sprint 1
