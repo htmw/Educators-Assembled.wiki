@@ -89,7 +89,10 @@ The Math APP caters to students requiring real-time educational resources and ed
 ### Sprint 2
 2. Video <br>
 2a. Deliverable 2 PDF<br>
-2b. Deliverable 2 PPT
+2b. Deliverable 2 PPT<br>
+2c. Prototype<br>
+2d. Demo<br>
+2e. Source Code
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1 Completed Tasks
