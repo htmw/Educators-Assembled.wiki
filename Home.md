@@ -93,7 +93,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
 
 ### Sprint 2
-2. Video <br>
+2. [Watch Deliverable 1 Presentation Video](https://youtu.be/N-3iSG2Wo7w) | <br>
 2a. [Deliverable 2 Presentation as PDF](https://github.com/user-attachments/files/16088235/Deliverable.2.Presentation.pdf)<br>
 2b. [Deliverable 2 Presentation as PPT](https://github.com/user-attachments/files/16088213/Deliverable.2.Presentation.pptx)<br>
 2c. Demo<br>
@@ -111,7 +111,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 ## Retrospectives
 ### Sprint 1
 1. [Watch Sprint 1 Retrospective Video](https://youtu.be/Urx7-Mar1ZM) | [Download Sprint 1 Retrospective Video](https://github.com/htmw/Educators-Assembled/assets/128095011/d77b998e-7967-429e-af02-75801e82600e)<br>
-1a. [View Sprint 1 Retrospective Presentation](https://github.com/user-attachments/files/15878110/Retrospective.1.Presentation.pdf)
+1a. [View Sprint 1 Retrospective Presentation](https://github.com/user-attachments/files/15878110/Retrospective.1.Presentation.pdf) | [Download Sprint 2 Retrospective Video](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Retrospective.mp4)
 
 ### Sprint 2
 1.  [Watch Sprint 2 Retrospective Video](https://youtu.be/tdso-1jmHrA)<br>
