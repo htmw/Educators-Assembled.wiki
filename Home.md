@@ -52,6 +52,9 @@ The Math APP caters to students requiring real-time educational resources and ed
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/tensorflow%20lite%20logo1.png" alt="Tensor Logo" style="width: 100px;">
             <div><strong>TensorLite Flow</strong></div>
         </td>
+        <td style="text-align: center;">
+            <img src="https://github.com/htmw/Educators-Assembled/blob/main/icons8-python-48.png" alt="Python Logo" style="width: 150px;">
+        </td>
    </tr>
 </table>
 
