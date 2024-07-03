@@ -54,6 +54,7 @@ The Math APP caters to students requiring real-time educational resources and ed
         </td>
         <td style="text-align: center;">
             <img src="https://github.com/htmw/Educators-Assembled/blob/main/icons8-python-48.png" alt="Python Logo" style="width: 150px;">
+            <div><strong>Python</strong></div>
         </td>
    </tr>
 </table>
