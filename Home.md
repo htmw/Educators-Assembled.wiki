@@ -34,8 +34,10 @@ The Math APP caters to students requiring real-time educational resources and ed
 **Testing and Debugging**: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
 
 # User Interface
-
-**[INSERT SCREENSHOTS]()**
+![Application Screenshots for Geometry Classification](https://github.com/htmw/Educators-Assembled/assets/128095011/986a8242-5856-49f2-a79d-97028f754e2c)
+![Application Screenshots for Algebra](https://github.com/htmw/Educators-Assembled/assets/128095011/2b0ae5e4-2eb8-4f0e-8546-4d8fcc041b62)
+![Application Screenshots for Precalculus](https://github.com/htmw/Educators-Assembled/assets/128095011/cb4bd615-6f34-450c-8045-d8733d15d4bd)
+![Application Screenshots for Counting & Probability](https://github.com/htmw/Educators-Assembled/assets/128095011/d55d81fd-dfc3-4d41-9ff1-9a55e916e0a7)
 
 # Language and Tools
 ## Programming Languages and Frameworks
