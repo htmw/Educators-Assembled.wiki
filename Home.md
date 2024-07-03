@@ -96,7 +96,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 2. [Watch Deliverable 1 Presentation Video](https://youtu.be/N-3iSG2Wo7w) | [Click here to download the mp4](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Deliverable%20Presentation%20(1).mp4)<br>
 2a. [Deliverable 2 Presentation as PDF](https://github.com/user-attachments/files/16088235/Deliverable.2.Presentation.pdf)<br>
 2b. [Deliverable 2 Presentation as PPT](https://github.com/user-attachments/files/16088213/Deliverable.2.Presentation.pptx)<br>
-2c. Demo<br>
+2c. [Watch Sprint 2 Demo](https://studio.youtube.com/video/osOztPIPaiA/edit)<br>
 2d. [Source Code](https://github.com/htmw/Educators-Assembled/tree/main/app)
 
 ## Sprint Burndown Charts and Completed Tasks
