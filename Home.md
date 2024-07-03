@@ -91,8 +91,8 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 ### Sprint 2
 2. Video <br>
-2a. Deliverable 2 PDF<br>
-2b. Deliverable 2 PPT<br>
+2a. [Deliverable 2 Presentation as PDF](https://github.com/user-attachments/files/16088235/Deliverable.2.Presentation.pdf)<br>
+2b. [Deliverable 2 Presentation as PPT](https://github.com/user-attachments/files/16088213/Deliverable.2.Presentation.pptx)<br>
 2c. Prototype<br>
 2d. Demo<br>
 2e. Source Code
