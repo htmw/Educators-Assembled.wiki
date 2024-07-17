@@ -33,7 +33,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 **Testing and Debugging**: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
 
-# User Interface
+## User Interface
 <img src="https://github.com/htmw/Educators-Assembled/blob/main/Geometry_ex.PNG" width="200" height="400" alt="Application Screenshot for Geometry">
 <img src="https://github.com/htmw/Educators-Assembled/blob/main/Precalculus_ex.PNG" width="200" height="400" alt="Application Screenshot for Precalculus">
 <img src="https://github.com/htmw/Educators-Assembled/blob/main/Algebra_ex.PNG" width="200" height="400" alt="Application Screenshot for Algebra">
