@@ -94,11 +94,18 @@ The Math APP caters to students requiring real-time educational resources and ed
 1b. [View Deliverable 1 Presentation as PPT](https://github.com/user-attachments/files/15780268/Deliverable.1.Presentation.pptx)
 
 ### Sprint 2
-2. [Watch Deliverable 1 Presentation Video](https://youtu.be/N-3iSG2Wo7w) | [Click here to download the mp4](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Deliverable%20Presentation%20(1).mp4)<br>
+2. [Watch Deliverable 2 Presentation Video](https://youtu.be/N-3iSG2Wo7w) | [Click here to download the mp4](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Deliverable%20Presentation%20(1).mp4)<br>
 2a. [Deliverable 2 Presentation as PDF](https://github.com/user-attachments/files/16088235/Deliverable.2.Presentation.pdf)<br>
 2b. [Deliverable 2 Presentation as PPT](https://github.com/user-attachments/files/16088213/Deliverable.2.Presentation.pptx)<br>
 2c. [Watch Sprint 2 Demo](https://studio.youtube.com/video/osOztPIPaiA/edit) | [Click here to download the mp4](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Demo.mp4) <br>
 2d. [Source Code](https://github.com/htmw/Educators-Assembled/tree/main/app)
+
+### Sprint 3
+3. IN PROGRESS [Watch Deliverable 3 Presentation Video]() | [Click here to download the mp4]()<br>
+3a. IN PROGRESS [Deliverable 3 Presentation as PDF]()<br>
+3b. IN PROGRESS [Deliverable 3 Presentation as PPT]()<br>
+3c. IN PROGRESS [Watch Sprint 3 Demo]() <br>
+3d. IN PROGRESS [Source Code]()
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 1 Completed Tasks
@@ -108,6 +115,11 @@ The Math APP caters to students requiring real-time educational resources and ed
 1. [Burndown Chart](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%202%20Burnout%20Chart%20-%20UPDATED.pdf)
 2. [Sprint 2 Completed Tasks](https://github.com/htmw/Educators-Assembled/blob/main/All%20Sprints%20Completed%20Tasks%20-%20Sprint%202.pdf)
 3. [Team Velocity](https://github.com/htmw/Educators-Assembled/blob/main/Metrics_%20Team%20Velocity%20w_Comp-Comm%20Ratio%20-%20Sprint%202%20(1).pdf)
+
+### Sprint 3 Burndown Charts and Completed Tasks
+1. IN PROGRESS [Burndown Chart]()
+2. IN PROGRESS [Sprint 2 Completed Tasks]()
+3. IN PROGRESS [Team Velocity]()
 
 ## Retrospectives
 ### Sprint 1
