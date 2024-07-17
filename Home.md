@@ -118,7 +118,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 ### Sprint 3 Burndown Charts and Completed Tasks
 1. IN PROGRESS [Burndown Chart]()
-2. IN PROGRESS [Sprint 2 Completed Tasks]()
+2. IN PROGRESS [Sprint 3 Completed Tasks]()
 3. IN PROGRESS [Team Velocity]()
 
 ## Retrospectives
@@ -130,6 +130,9 @@ The Math APP caters to students requiring real-time educational resources and ed
 1.  [Watch Sprint 2 Retrospective Video](https://youtu.be/tdso-1jmHrA)<br>
 1a. [View Sprint 2 Retrospective Presentation](https://github.com/user-attachments/files/16088479/Sprint.2.Retrospective.pdf)
 
+### Sprint 3
+1.  IN PROGRESS [Watch Sprint 3 Retrospective Video]()<br>
+1a. IN PROGRESS [View Sprint 3 Retrospective Presentation]()
 
 ## Team Working Agreement
 [Team Working Agreement as PDF](https://github.com/user-attachments/files/15541041/Team.Agreement.pdf) | [Team Agreement as Word Document](https://github.com/user-attachments/files/15541044/Team.Agreement.docx)
@@ -140,7 +143,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 [Sequence Diagram](https://github.com/user-attachments/files/16059357/Sequence_Diagram.pdf)
 
-
+IN PROGRESS [Class Diagram (UML Diagram)]()
 
 # Additional Project Artifacts
 ## Product Personas
