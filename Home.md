@@ -20,7 +20,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 ***
 # Team Members
 
-![O Arroyo](https://github.com/htmw/Educators-Assembled/assets/128095011/3287f9b0-2580-4c72-abba-8c13e75910a2) Olivia Arroyo <br> Product Owner/ Developer<br>oa92316n@pace.edu | ![photo](https://github.com/htmw/Educators-Assembled/assets/100736782/6d81c976-4741-41de-bdf0-89e12eaf8d1c) Xiaofeng Leng <br> Developer <br>xl98363p@pace.edu | ![A Obas](https://github.com/htmw/Educators-Assembled/blob/main/Amelie_Obas.jpg) Amélie Obas <br> Scrum Master <br>ao89721@pace.edu |
+![O Arroyo](https://github.com/htmw/Educators-Assembled/assets/128095011/3287f9b0-2580-4c72-abba-8c13e75910a2) Olivia Arroyo <br> Product Owner/ Developer<br>oa92316n@pace.edu | ![photo](https://github.com/htmw/Educators-Assembled/assets/100736782/6d81c976-4741-41de-bdf0-89e12eaf8d1c) Xiaofeng Leng <br> Developer <br>xl98363p@pace.edu | ![A Obas](https://github.com/htmw/Educators-Assembled/blob/main/Amelie_Obas.jpg) Amélie Obas <br> Scrum Master <br>ao89721p@pace.edu |
 |:---: | :---: | :---:| 
 
 ***
