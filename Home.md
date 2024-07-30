@@ -139,6 +139,10 @@ The Math APP caters to students requiring real-time educational resources and ed
 2. IN PROGRESS [Sprint 3 Completed Tasks]()
 3. IN PROGRESS [Team Velocity]()
 
+### Historical Burndown Chart and Velocity
+1. [Historical Burndown Chart]()
+2. [Historical Team Velocity]()
+
 ## Retrospectives
 ### Sprint 1
 1. [Watch Sprint 1 Retrospective Video](https://youtu.be/Urx7-Mar1ZM) | [Download Sprint 1 Retrospective Video](https://github.com/htmw/Educators-Assembled/assets/128095011/d77b998e-7967-429e-af02-75801e82600e)<br>
