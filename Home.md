@@ -176,7 +176,7 @@ IN PROGRESS [Class Diagram (UML Diagram)]()
 [Tutor](https://github.com/user-attachments/files/15520092/TutorPersona.pdf)
 
 ## User Stories
-[View Product Backlog User Stories PDF](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_%20User%20Stories%20Final.pdf) | [Download Product Backlog User Stories as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Product%20Backlog%20User%20Stories.xlsx)
+[View Product Backlog User Stories PDF](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_%20User%20Stories%20Final.pdf) | [Download Product Backlog User Stories as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_User%20Stories%20Final.xlsx)
 
 ## Acceptance Criteria 
 [View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria%20-%20Final.pdf) | [Download Acceptance Criteria as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.xlsx)
