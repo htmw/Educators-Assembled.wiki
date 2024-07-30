@@ -183,5 +183,5 @@ IN PROGRESS [Class Diagram (UML Diagram)]()
 
 ## Application Test Cases
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases%20-%20Test%20Case.pdf) | [Download Test Cases Sprint 2 as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases.xlsx)<br>
-[View Test Cases Sprint 3 PDF]() | [Download Test Cases Sprint 3 as Excel]()
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases%20-%20Sprint%203.pdf) | [Download Test Cases Sprint 3 as Excel]()
 
