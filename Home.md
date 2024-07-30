@@ -182,5 +182,6 @@ IN PROGRESS [Class Diagram (UML Diagram)]()
 [View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria%20-%20Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.xlsx)
 
 ## Application Test Cases
-[View Test Cases PDF](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases%20-%20Test%20Case.pdf) | [Download Test Cases as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases.xlsx)
+[View Test Cases Sprint 2 PDF](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases%20-%20Test%20Case.pdf) | [Download Test Cases Sprint 2 as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases.xlsx)
+[View Test Cases Sprint 3 PDF]() | [Download Test Cases Sprint 3 as Excel]()
 
