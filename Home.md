@@ -34,11 +34,14 @@ The Math APP caters to students requiring real-time educational resources and ed
 **Testing and Debugging**: Conduct thorough testing and debugging to ensure the functionality and reliability of the app on different Android devices.
 
 ## User Interface
-![Student_MainPage](https://github.com/user-attachments/assets/1037a5f3-2475-41cd-b111-254ba5e0a67a)
+![Student_MainPage](https://github.com/user-attachments/assets/a71708a9-39ed-4617-bb84-de297f2feb79)
+![Student_HistoryPage](https://github.com/user-attachments/assets/78ef7a08-005e-4b4f-82e7-60e74a7e5a73)
 
-<img src="https://github.com/htmw/Educators-Assembled/blob/main/Precalculus_ex.PNG" width="200" height="400" alt="Application Screenshot for Precalculus">
-<img src="https://github.com/htmw/Educators-Assembled/blob/main/Algebra_ex.PNG" width="200" height="400" alt="Application Screenshot for Algebra">
-<img src="https://github.com/htmw/Educators-Assembled/blob/main/Counting__Probability_ex.PNG" width="200" height="400" alt="Application Screenshot for Probability">
+![Welcome_Page](https://github.com/user-attachments/assets/7bbe0427-7507-4c8b-b0a4-76b7524335f0)
+![Teacher_SubjectPage](https://github.com/user-attachments/assets/253d7090-9fa7-478a-88fd-e262696bf888)
+![Teacher_MainPage](https://github.com/user-attachments/assets/a9742e35-5589-49df-bceb-f07edc322d17)
+
+
 
 
 # Language and Tools
