@@ -179,7 +179,7 @@ IN PROGRESS [Class Diagram (UML Diagram)]()
 [View Product Backlog User Stories PDF](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_%20User%20Stories%20Final.pdf) | [Download Product Backlog User Stories as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Backlogs%20-%20Product%20Backlog_User%20Stories%20Final.xlsx)
 
 ## Acceptance Criteria 
-[View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria%20-%20Final.pdf) | [Download Acceptance Criteria as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria.xlsx)
+[View Acceptance Criteria PDF](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria%20-%20Final.pdf) | [Download Acceptance Criteria as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Acceptance%20Criteria%20-%20Final.pdf)
 
 ## Application Test Cases
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases%20-%20Test%20Case.pdf) | [Download Test Cases Sprint 2 as Excel](https://github.com/htmw/Educators-Assembled/blob/main/Test%20Cases.xlsx)<br>
