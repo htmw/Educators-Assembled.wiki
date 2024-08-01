@@ -112,8 +112,8 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 ### Sprint 3
 3. IN PROGRESS [Watch Deliverable 3 Presentation Video]() | [Click here to download the mp4]()<br>
-3a. IN PROGRESS [Deliverable 3 Presentation as PDF]()<br>
-3b. IN PROGRESS [Deliverable 3 Presentation as PPT]()<br>
+3a. [Deliverable 3 Presentation as PDF](https://github.com/htmw/Educators-Assembled/blob/main/Deliverable%203%20Presentation.pdf)<br>
+3b. [Deliverable 3 Presentation as PPT](https://github.com/htmw/Educators-Assembled/blob/main/Deliverable%203%20Presentation.pptx)<br>
 3c. IN PROGRESS [Watch Sprint 3 Demo]() <br>
 3d. IN PROGRESS [Source Code]()
 
