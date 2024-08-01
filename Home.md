@@ -94,7 +94,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 [MAPP Deployment Manual PDF](https://github.com/htmw/Educators-Assembled/blob/main/deployment_manual.docx.pdf)| [MAPP Deployment Manual Word](https://github.com/htmw/Educators-Assembled/blob/main/deployment_manual.docx)
 
 ## Technical Paper
-[MAPP Technical Paper PDF] (https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.pdf) | [MAPP Technical Paper WORD] (https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.docx)
+[MAPP Technical Paper PDF](https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.pdf) | [MAPP Technical Paper Word](https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.docx)
 
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
@@ -115,7 +115,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 3a. [Deliverable 3 Presentation as PDF](https://github.com/htmw/Educators-Assembled/blob/main/Deliverable%203%20Presentation.pdf)<br>
 3b. [Deliverable 3 Presentation as PPT](https://github.com/htmw/Educators-Assembled/blob/main/Deliverable%203%20Presentation.pptx)<br>
 3c. IN PROGRESS [Watch Sprint 3 Demo]() <br>
-3d. IN PROGRESS [Source Code]()
+3d. [Source Code](https://github.com/htmw/Educators-Assembled/tree/main/app)
 
 ## Sprint Metrics and Completed Tasks
 ### Sprint 1 Completed Tasks
