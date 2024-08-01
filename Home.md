@@ -91,10 +91,10 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 # MAPP Final Artifacts
 ## Application Manuals
-### [MAPP Deployment Manual PDF](https://github.com/htmw/Educators-Assembled/blob/main/deployment_manual.docx.pdf) | [MAPP Deployment Manual WORD](https://github.com/htmw/Educators-Assembled/blob/main/deployment_manual.docx)
+[MAPP Deployment Manual PDF](https://github.com/htmw/Educators-Assembled/blob/main/deployment_manual.docx.pdf) | [MAPP Deployment Manual WORD](https://github.com/htmw/Educators-Assembled/blob/main/deployment_manual.docx)
 
 ## Technical Paper
-### [MAPP Technical Paper PDF] (https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.pdf) | [MAPP Technical Paper WORD] (https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.docx)
+[MAPP Technical Paper PDF] (https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.pdf) | [MAPP Technical Paper WORD] (https://github.com/htmw/Educators-Assembled/blob/main/Technical%20Paper.docx)
 
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
