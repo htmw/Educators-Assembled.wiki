@@ -145,7 +145,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 1a. [View Sprint 2 Retrospective Presentation](https://github.com/user-attachments/files/16088479/Sprint.2.Retrospective.pdf)
 
 ### Sprint 3
-1.  IN PROGRESS [Watch Sprint 3 Retrospective Video]()<br>
+1.  [Watch Sprint 3 Retrospective Video](https://youtu.be/bKOdiV0rXow)<br>
 1a. IN PROGRESS [View Sprint 3 Retrospective Presentation]()
 
 ## Team Working Agreement
