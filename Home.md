@@ -165,7 +165,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 [Sequence Diagram](https://github.com/user-attachments/files/16059357/Sequence_Diagram.pdf)
 
-IN PROGRESS [Class Diagram (UML Diagram)]()
+[Class Diagram (UML Diagram)](https://github.com/htmw/Educators-Assembled/blob/main/Class%20Diagram%20(UML%20Diagram).pdf)
 
 # Additional Project Artifacts
 ## Product Personas
