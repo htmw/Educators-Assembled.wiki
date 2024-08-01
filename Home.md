@@ -91,18 +91,10 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 # MAPP Final Artifacts
 ## Application Manuals
-### MAPP Installation Manual
-[PDF] | [WORD]
-
-### MAPP API Documentation
-[PDF] | [WORD]
-
-### MAPP User Manual
-[PDF] | [WORD]
+### [MAPP Deployment Manual PDF]() | [MAPP Deployment Manual WORD]()
 
 ## Technical Paper
-### MAPP Technical Paper
-[PDF] | [WORD]
+### [MAPP Technical Paper PDF] | [MAPP Technical Paper WORD]
 
 # CS691 - Summer 2024 Deliverables 
 ## Presentations (Sprint Reviews)
