@@ -25,7 +25,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 
 ***
 # Project Design
-**Camera Input**: Implement CameraX to allow users to capture images of math problems directly within the app.
+**Problem Input**: Implement an input system for users to write their math problems directly into the app.
 
 **Image Recognition**: Utilize TensorFlow Lite for image recognition to identify math problem topics from the captured images.
 
