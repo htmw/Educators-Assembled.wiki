@@ -114,7 +114,7 @@ The Math APP caters to students requiring real-time educational resources and ed
 3. [Watch Deliverable 3 Presentation Video](https://youtu.be/8dFFEFBKQv0) | [Click here to download the mp4]()<br>
 3a. [Deliverable 3 Presentation as PDF](https://github.com/htmw/Educators-Assembled/blob/main/Deliverable%203%20Presentation.pdf)<br>
 3b. [Deliverable 3 Presentation as PPT](https://github.com/htmw/Educators-Assembled/blob/main/Deliverable%203%20Presentation.pptx)<br>
-3c. [Watch Sprint 3 Demo](https://github.com/htmw/Educators-Assembled/blob/main/Sprint%203%20Live%20Demo.mp4) <br>
+3c. [Watch Sprint 3 Demo](https://youtu.be/kLJCgHYNEVA) <br>
 3d. [Source Code](https://github.com/htmw/Educators-Assembled/tree/main/app)
 
 ## Sprint Metrics and Completed Tasks
